@@ -98,11 +98,12 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Related lists
 
+- [awesome-agent-instructions](https://github.com/agentskillspro/awesome-agent-instructions) - Formats, tools and research for AGENTS.md, CLAUDE.md and other agent instruction files (maintained by the list authors).
 - [awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills) - Tutorials, guides and directories of Agent Skills.
 - [awesome-agent-skills-security](https://github.com/LLMSecurity/awesome-agent-skills-security) - Research on attacks against and defences for Agent Skills.
 - [awesome-claude-skills (ComposioHQ)](https://github.com/ComposioHQ/awesome-claude-skills) - Claude Skills, resources and tools.
 - [awesome-claude-skills (travisvn)](https://github.com/travisvn/awesome-claude-skills) - Claude Skills and resources, with a focus on Claude Code.
-- [awesome-llm-testing](https://github.com/agentskillspro/awesome-llm-testing) - Tools for testing prompts, agents and LLM applications (maintained by the list authors).
+- [awesome-llm-testing](https://github.com/goodput-dev/awesome-llm-testing) - Tools for testing LLM applications (maintained by the list authors' affiliates).
 - [awesome-prompt-languages](https://github.com/agentskillspro/awesome-prompt-languages) - Prompt languages, file formats and structured generation tools (maintained by the list authors).
 
 ## Disclosure
